@@ -1,0 +1,76 @@
+{
+    "name": "cocos_inspector",
+    "version": "2.2.4",
+    "package_version": 2,
+    "description": "Cocos Runtime Inspector for cocos creator3.x",
+    "author": "chuan.zhang",
+    "main": "./main.js",
+    "contributions": {
+        "scene": {
+            "script": "./scene-script.js"
+        },
+        "menu": [
+            {
+                "path": "扩展/Cocos Inspector",
+                "label": "预览模式",
+                "message": "previewMode"
+            },
+            {
+                "path": "扩展/Cocos Inspector",
+                "label": "构建移动端模式",
+                "message": "buildMobileMode"
+            },
+            {
+                "path": "扩展/Cocos Inspector",
+                "label": "构建桌面端模式",
+                "message": "buildDesktopMode"
+            },
+            {
+                "path": "扩展/Cocos Inspector",
+                "label": "打开自定义页面",
+                "message": "openCustomPage"
+            },
+            {
+                "path": "扩展/Cocos Inspector",
+                "label": "刷新",
+                "message": "refresh"
+            }
+        ],
+        "shortcuts": [
+            {
+                "message": "previewMode",
+                "win": "shift+enter",
+                "mac": "shift+enter"
+            }
+        ],
+        "messages": {
+            "previewMode": {
+                "methods": [
+                    "previewMode"
+                ]
+            },
+            "buildMobileMode": {
+                "methods": [
+                    "buildMobileMode"
+                ]
+            },
+            "buildDesktopMode": {
+                "methods": [
+                    "buildDesktopMode"
+                ]
+            },
+            "openCustomPage": {
+                "methods": [
+                    "openCustomPage"
+                ]
+            },
+            "refresh": {
+                "methods": [
+                    "refresh"
+                ]
+            }
+        }
+    },
+    "dependencies": {},
+    "_storeId": "d075adbeba481f2b9419a3a5d630695b"
+}
